@@ -1,0 +1,14 @@
+#variaveis/entradas 
+valor_hora = 60.20
+horas_trabalhadas = int(input)("quantas horas foram trabalhadas? ")
+#processos
+if horas_trabalhadas<=20: 
+    salario = valor_hora*horas_trabalhadas 
+else:
+    adicional = horas_trabalhadas*0.3
+    salario = valor_hora*horas_trabalhadas+adicional 
+
+#saidas 
+print(f'o funcionario rebera {salario} de salario')
+
+#ternario pyton 
